@@ -1,0 +1,10 @@
+@import "base.css";
+body{background:#F1F2EF;color:#1A1C1E}h1,h2,.brand{font-family:ui-rounded,-apple-system,system-ui}
+.eyebrow,.meta,.stat span,.check li span{color:#62666B}.pill{background:#E7E9E4;padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600}
+.stat,.item,.check li{background:#fff;border-radius:16px}.stat.warn{background:#F5CDB8;color:#6A2A0C}.stat.warn span{color:#6A2A0C}
+.thumb{background:#EFE5A2;color:#4A430E;border-radius:10px}.thumb.bank{background:#D9D2F5;color:#2F2466}
+.chip{background:#E7E9E4;border-radius:99px}.chip.sel{background:#1A1C1E;color:#fff}button{border-radius:12px;background:#E7E9E4;color:#1A1C1E}button.pri{background:#1A1C1E;color:#fff}
+.item.quiet{opacity:.7}.check i{border-radius:99px;border:2px solid #C8CBC4}.check .done i{background:#2E7D5B;border-color:#2E7D5B}.check .done{color:#62666B}
+.check .late{background:#F5CDB8;color:#6A2A0C}.check .late span{color:#6A2A0C;font-weight:600}.check .late i{border-color:#6A2A0C}
+.tabs{background:rgba(241,242,239,.92);backdrop-filter:blur(12px)}.tabs a{color:#62666B}.tabs a.on{color:#1A1C1E}
+.side a{border-radius:12px;color:#1A1C1E}.side a.on{background:#fff}.side b{background:#E7E9E4;border-radius:99px;padding:0 8px;font-size:12px}.side b.late{background:#F5CDB8;color:#6A2A0C}

@@ -1,0 +1,12 @@
+@import "base.css";
+body{background:#FBF8F1;color:#22201B}h1,.brand,.num,.stat strong{font-family:"Iowan Old Style","Charter",Georgia,serif}h1{font-weight:500;font-size:34px}
+h2{font-size:12px;letter-spacing:.06em;color:#7A7364;border-bottom:1px solid #E3DCCB;padding-bottom:6px}
+.eyebrow,.meta,.stat span,.check li span{color:#7A7364}.pill{border:1px solid #D9D0BC;padding:5px 12px;border-radius:6px;font-size:13px}
+.stats{gap:0;border-top:1px solid #E3DCCB;border-bottom:1px solid #E3DCCB}.stat{border-right:1px solid #E3DCCB}.stat:last-child{border:0}.stat strong{font-size:18px;font-weight:500}.stat.warn strong{color:#A3361B}
+.item{padding:14px 0;border-bottom:1px solid #E3DCCB;margin:0}.thumb{background:#EFE8D8;border-radius:4px;color:#7A7364}.thumb.bank{background:#E3EAE3}
+.num{font-size:17px}.chip{border:1px solid #D9D0BC;border-radius:4px}.chip.sel{background:#22201B;color:#FBF8F1;border-color:#22201B}
+button{border-radius:6px;background:transparent;border:1px solid #D9D0BC;color:#22201B}button.pri{background:#1F4D3A;color:#fff;border-color:#1F4D3A}.item.quiet{color:#7A7364}
+.check li{border-bottom:1px solid #E3DCCB;margin:0;padding:12px 0}.check i{border:1.5px solid #B5AB94;border-radius:3px}.check .done i{background:#1F4D3A;border-color:#1F4D3A}.check .done{color:#7A7364;text-decoration:line-through}
+.check .late{color:#A3361B}.check .late span{color:#A3361B;font-weight:600}.check .late i{border-color:#A3361B}
+.tabs{background:#FBF8F1;border-top:1px solid #E3DCCB}.tabs a{color:#7A7364}.tabs a.on{color:#1F4D3A}
+.side{border-right:1px solid #E3DCCB}.side a{color:#22201B;border-radius:4px}.side a.on{background:#EFE8D8}.side b{font-weight:500;color:#7A7364}.side b.late{color:#A3361B}
