@@ -91,6 +91,8 @@ main{flex:1;min-width:0;padding:calc(env(safe-area-inset-top,0px) + 16px) 16px c
 .tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px}
 .tbl tr.sum td{font-weight:700;border-bottom:0}
 .scroll{overflow-x:auto}
+.scroll .tbl td,.scroll .tbl th{white-space:nowrap;padding-right:14px}
+.scroll .tbl td:last-child,.scroll .tbl th:last-child{padding-right:0}
 /* tabs + side */
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:space-around;padding:6px 4px calc(env(safe-area-inset-bottom,0px) + 6px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line)}
 .tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;color:var(--mute);text-decoration:none;min-height:48px;justify-content:center;position:relative}
