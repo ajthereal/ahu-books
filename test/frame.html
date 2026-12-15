@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>AHU Books size test</title><meta name="robots" content="noindex">
 <style>body{margin:0;background:#888;font:13px system-ui}iframe{border:0;background:#fff;display:block;margin:8px}</style></head>
 <body><script>
-/* test page: shows the app at a fixed device size. ?w=390&h=844&p=../index.html#inbox */
-var q=new URLSearchParams(location.search),f=document.createElement('iframe');
+/* test page: shows the app at a fixed device size. ?w=390&h=844&demo=1#ledger (the hash picks the screen) */
+var q=new URLSearchParams(location.search);if(q.get('demo')==='1')localStorage.setItem('ahu-demo','1');var f=document.createElement('iframe');
 f.width=q.get('w')||390;f.height=q.get('h')||844;f.src=(q.get('p')||'../index.html')+(location.hash||'');f.title='AHU Books';document.body.appendChild(f);
 </script></body></html>

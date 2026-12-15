@@ -5,7 +5,7 @@ var THUMBS={};
 function route(){var h=(location.hash||'').replace('#','');if(h.indexOf('connect=')===0){takeConnect(h.slice(8));return}S.tab=TABS.some(function(t){return t[0]===h})?h:'inbox';render();window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 function takeConnect(b64){try{var o=JSON.parse(atob(decodeURIComponent(b64)));if(o.url&&o.token){CFG={url:o.url,token:o.token};saveCfg();setDemo(false)}}catch(e){toast('That connect link is not complete.')}history.replaceState(null,'',location.pathname+'#inbox');S.tab='inbox';load()}
-function badge(id){if(id==='inbox'){var n=DATA.inbox.length;return n?'<span class="badge">'+n+'</span>':''}if(id==='close'){var l=lateCount();return l?'<span class="badge late" aria-label="'+l+' overdue">'+l+'</span>':''}return ''}
+function badge(id){if(!S.loaded)return '';if(id==='inbox'){var n=DATA.inbox.length;return n?'<span class="badge">'+n+'</span>':''}if(id==='close'){var l=lateCount();return l?'<span class="badge late" aria-label="'+l+' overdue">'+l+'</span>':''}return ''}
 function nav(){var I={inbox:'inbox',ledger:'ledger',owed:'owed',close:'close',tax:'tax'},short={owed:'Owed',close:'Close'};
  $('#side').innerHTML='<div class="brand">AHU Books</div>'+TABS.map(function(t){return '<a href="#'+t[0]+'"'+(S.tab===t[0]?' aria-current="page"':'')+'>'+icon(I[t[0]])+'<span>'+t[1]+'</span>'+badge(t[0])+'</a>'}).join('')+'<a href="#" data-act="settings">'+icon('gear')+'<span>Settings</span></a><div class="foot">'+syncText()+'</div>';
  $('#tabs').innerHTML=TABS.map(function(t){return '<a href="#'+t[0]+'"'+(S.tab===t[0]?' aria-current="page"':'')+'>'+icon(I[t[0]])+'<span>'+(short[t[0]]||t[1])+'</span>'+badge(t[0])+'</a>'}).join('')}
