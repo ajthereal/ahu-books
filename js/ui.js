@@ -44,7 +44,7 @@ function itemCard(it){var bank=it.kind==='bank',id=esc(it.id);
   body='<div class="chips" role="group" aria-label="Category">'+catChips(it)+'</div>'+
   (ready?'':'<div class="note">'+(!it.amount||!it.date?(DATA.ai?'Tap Read with AI, or Edit to type the date and amount.':'Tap Edit to type the date and amount.'):'Pick a category.')+'</div>')+
   '<div class="acts"><button class="btn pri" data-act="confirm" data-id="'+id+'"'+(ready?'':' disabled')+'>Confirm and file</button>'+(DATA.ai?'<button class="btn" data-act="ai" data-id="'+id+'">Read with AI</button>':'')+'<button class="btn" data-act="edit" data-id="'+id+'">Edit</button><button class="btn link" data-act="dismiss" data-why="skip" data-id="'+id+'">Skip</button></div>'}
- return '<article class="card item" id="it-'+id+'"><div style="display:contents">'+thumb+'</div><div class="ibody">'+head+body+(it.err?'<div class="note err" role="alert">'+esc(it.err)+'</div>':'')+'</div></article>'}
+ return '<article class="card item" id="it-'+id+'"><div class="ihead">'+thumb+'<div class="ibody">'+head+'</div></div>'+body+(it.err?'<div class="note err" role="alert">'+esc(it.err)+'</div>':'')+'</article>'}
 function catChips(it){var top4=[it.cat].concat(['Meeting_Expense','Fuel_Expense','Toll_Parking_Expense','Vehicle_Maintenance_Expense']).filter(function(c,i,a){return c&&a.indexOf(c)===i}).slice(0,4);
  return top4.map(function(c){return '<button class="chip" data-act="cat" data-id="'+esc(it.id)+'" data-v="'+c+'" aria-pressed="'+(it.cat===c)+'">'+catLabel(c)+'</button>'}).join('')+'<button class="chip" data-act="edit" data-id="'+esc(it.id)+'">More</button>'}
 function findItem(id){return DATA.inbox.filter(function(x){return x.id===id})[0]}

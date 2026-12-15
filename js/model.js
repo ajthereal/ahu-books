@@ -36,7 +36,7 @@ function prepItem(it){
  it.match=it.date&&it.amount?DATA.tx.filter(function(t){return t.date===it.date&&Math.round(t.gross)===Math.round(it.amount)})[0]||null:null;
  var stem=String(it.name||'').replace(/\s*\(\d+\)(?=\.\w+$)/,'');
  it.dupOf=it.kind==='receipt'?(DATA.inbox.filter(function(o){return o!==it&&o.kind==='receipt'&&String(o.name).replace(/\s*\(\d+\)(?=\.\w+$)/,'')===stem&&(!it.size||o.size===it.size)&&DATA.inbox.indexOf(o)<DATA.inbox.indexOf(it)})[0]||null):null}
-function inboxSorted(){var rank=function(i){return i.dupOf?2:i.match?1:0};return DATA.inbox.slice().sort(function(a,b){return rank(a)-rank(b)||String(b.date||b.added).localeCompare(String(a.date||a.added))})}
+function inboxSorted(){var rank=function(i){return i.dupOf?3:i.match?2:(!i.amount||!i.date)?1:0};return DATA.inbox.slice().sort(function(a,b){return rank(a)-rank(b)||String(b.date||b.added).localeCompare(String(a.date||a.added))})}
 /* ---------- ledger ---------- */
 function months(){var s={};DATA.tx.forEach(function(t){s[t.date.slice(0,7)]=1});s[today().slice(0,7)]=1;return Object.keys(s).sort()}
 function txIn(prefix,f){return DATA.tx.filter(function(t){return t.date.indexOf(prefix)===0&&(!f||f(t))})}
